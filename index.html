@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SocialHub - Connect & Share</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2C6.48 2 2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3l-.5 3H13v6.95c5.05-.5 9-4.76 9-9.95 0-5.52-4.48-10-10-10z"/>
+        </svg>
+      </div>
+      <div class="search-box">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"/>
+          <path d="m21 21-4.35-4.35"/>
+        </svg>
+        <input type="text" class="search-input" placeholder="Search SocialHub">
+      </div>
+    </div>
+
+    <nav class="nav-center">
+      <a href="#" class="nav-item active">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+        </svg>
+      </a>
+      <a href="#" class="nav-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+          <circle cx="9" cy="7" r="4"/>
+          <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+        </svg>
+      </a>
+      <a href="#" class="nav-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+          <line x1="8" y1="21" x2="16" y2="21"/>
+          <line x1="12" y1="17" x2="12" y2="21"/>
+        </svg>
+      </a>
+      <a href="#" class="nav-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 0 1-8 0"/>
+        </svg>
+      </a>
+    </nav>
+
+    <div class="nav-right">
+      <button class="icon-btn" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="1"/>
+          <circle cx="12" cy="5" r="1"/>
+          <circle cx="12" cy="19" r="1"/>
+        </svg>
+      </button>
+      <button class="icon-btn" aria-label="Messenger">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2C6.36 2 2 6.13 2 11.7c0 2.91 1.19 5.44 3.14 7.17.16.13.26.35.27.57l.05 1.78c.04.57.61.94 1.13.71l1.98-.87c.17-.08.36-.1.55-.06.91.25 1.88.38 2.88.38 5.64 0 10-4.13 10-9.7S17.64 2 12 2zm6 7.46l-2.93 4.67c-.47.75-1.47.92-2.17.37l-2.33-1.75a.6.6 0 0 0-.72 0l-3.15 2.39c-.42.32-.97-.18-.69-.63l2.93-4.67c.47-.75 1.47-.92 2.17-.37l2.33 1.75a.6.6 0 0 0 .72 0l3.15-2.39c.42-.32.97.18.69.63z"/>
+        </svg>
+        <span class="notification-dot"></span>
+      </button>
+      <button class="icon-btn" aria-label="Notifications">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/>
+        </svg>
+        <span class="notification-dot"></span>
+      </button>
+      <button class="profile-btn" aria-label="Profile">
+        <img src="c:\Users\Studen\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\7226C75431971ADDB1F6182B97C52ADF9CBDCCE0\transfers\2026-14\WhatsApp Image 2026-01-31 at 12.39.00 AM.jpeg" alt="Profile">
+      </button>
+    </div>
+  </header>
+
+  <div id="story1" class="story-modal">
+    <div class="story-player">
+      <div class="story-progress"><div class="story-progress-fill"></div></div>
+      <div class="story-player-header">
+        <div class="story-player-avatar">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=face" alt="Kaleem">
+        </div>
+        <div>
+          <div class="story-player-name">Kaleem Umrani</div>
+          <div class="story-player-time">2h ago</div>
+        </div>
+      </div>
+      <a href="#" class="story-close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </a>
+      <div class="story-player-content">
+        <img src="../WhatsApp Image 2026-03-18 at 6.53.22 PM.jpeg" alt="Story">
+      </div>
+    </div>
+  </div>
+
+  <div id="story2" class="story-modal">
+    <div class="story-player">
+      <div class="story-progress"><div class="story-progress-fill"></div></div>
+      <div class="story-player-header">
+        <div class="story-player-avatar">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face" alt="Sara">
+        </div>
+        <div>
+          <div class="story-player-name">Sara Ali</div>
+          <div class="story-player-time">4h ago</div>
+        </div>
+      </div>
+      <a href="#" class="story-close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </a>
+      <div class="story-player-content">
+        <img src="https://images.unsplash.com/photo-1682687221038-404670f09961?w=400&h=700&fit=crop" alt="Story">
+      </div>
+    </div>
+  </div>
+
+  <div id="story3" class="story-modal">
+    <div class="story-player">
+      <div class="story-progress"><div class="story-progress-fill"></div></div>
+      <div class="story-player-header">
+        <div class="story-player-avatar">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=80&h=80&fit=crop&crop=face" alt="Ahmed">
+        </div>
+        <div>
+          <div class="story-player-name">Ahmed Khan</div>
+          <div class="story-player-time">6h ago</div>
+        </div>
+      </div>
+      <a href="#" class="story-close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </a>
+      <div class="story-player-content">
+        <img src="https://images.unsplash.com/photo-1682695794947-17061dc284dd?w=400&h=700&fit=crop" alt="Story">
+      </div>
+    </div>
+  </div>
+
+  <div id="story4" class="story-modal">
+    <div class="story-player">
+      <div class="story-progress"><div class="story-progress-fill"></div></div>
+      <div class="story-player-header">
+        <div class="story-player-avatar">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face" alt="Fatima">
+        </div>
+        <div>
+          <div class="story-player-name">Fatima Noor</div>
+          <div class="story-player-time">8h ago</div>
+        </div>
+      </div>
+      <a href="#" class="story-close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </a>
+      <div class="story-player-content">
+        <img src="https://images.unsplash.com/photo-1682695796954-bad0d0f59ff1?w=400&h=700&fit=crop" alt="Story">
+      </div>
+    </div>
+  </div>
+
+  <div id="story5" class="story-modal">
+    <div class="story-player">
+      <div class="story-progress"><div class="story-progress-fill"></div></div>
+      <div class="story-player-header">
+        <div class="story-player-avatar">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face" alt="Bilal">
+        </div>
+        <div>
+          <div class="story-player-name">Bilal Hassan</div>
+          <div class="story-player-time">10h ago</div>
+        </div>
+      </div>
+      <a href="#" class="story-close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </a>
+      <div class="story-player-content">
+        <img src="https://images.unsplash.com/photo-1682686580024-580519d4b2d2?w=400&h=700&fit=crop" alt="Story">
+      </div>
+    </div>
+  </div>
+
+  <div id="story6" class="story-modal">
+    <div class="story-player">
+      <div class="story-progress"><div class="story-progress-fill"></div></div>
+      <div class="story-player-header">
+        <div class="story-player-avatar">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&h=80&fit=crop&crop=face" alt="Zainab">
+        </div>
+        <div>
+          <div class="story-player-name">Zainab Raza</div>
+          <div class="story-player-time">12h ago</div>
+        </div>
+      </div>
+      <a href="#" class="story-close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </a>
+      <div class="story-player-content">
+        <img src="https://images.unsplash.com/photo-1682687220063-4742bd7fd538?w=400&h=700&fit=crop" alt="Story">
+      </div>
+    </div>
+  </div>
+
+  <main class="main-container">
+    <aside class="sidebar-left">
+      <div class="sidebar-item">
+        <div class="sidebar-avatar">
+          <img src="c:\Users\Studen\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\7226C75431971ADDB1F6182B97C52ADF9CBDCCE0\transfers\2026-14\WhatsApp Image 2026-01-31 at 12.39.00 AM.jpeg" alt="Hanif Zehri">
+        </div>
+        <span class="sidebar-text">Hanif Zehri</span>
+      </div>
+
+      <div class="sidebar-item">
+        <div class="sidebar-icon blue">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+          </svg>
+        </div>
+        <span class="sidebar-text">Meta AI</span>
+      </div>
+      <div class="sidebar-item">
+        <div class="sidebar-icon orange">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+          </svg>
+        </div>
+        <span class="sidebar-text">Find Friends</span>
+      </div>
+
+      <div class="sidebar-item">
+        <div class="sidebar-icon purple">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+          </svg>
+        </div>
+        <span class="sidebar-text">Groups</span>
+      </div>
+
+      <div class="sidebar-item">
+        <div class="sidebar-icon green">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+          </svg>
+        </div>
+        <span class="sidebar-text">Marketplace</span>
+      </div>
+
+      <div class="sidebar-item">
+        <div class="sidebar-icon pink">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11zM9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm-8 4H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2z"/>
+          </svg>
+        </div>
+        <span class="sidebar-text">Events</span>
+      </div>
+
+      <div class="sidebar-item">
+        <div class="sidebar-icon teal">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M21 6h-2v9H6v2c0 .55.45 1 1 1h11l4 4V7c0-.55-.45-1-1-1zm-4 6V3c0-.55-.45-1-1-1H3c-.55 0-1 .45-1 1v14l4-4h10c.55 0 1-.45 1-1z"/>
+          </svg>
+        </div>
+        <span class="sidebar-text">Messenger</span>
+      </div>
+
+      <div class="sidebar-item">
+        <div class="sidebar-icon red">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M21 6H3c-1.1 0-2 .9-2 2v8c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-10 7H8v3H6v-3H3v-2h3V8h2v3h3v2zm4.5 2c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm4-3c-.83 0-1.5-.67-1.5-1.5S18.67 9 19.5 9s1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
+          </svg>
+        </div>
+        <span class="sidebar-text">Gaming</span>
+      </div>
+
+      <div class="sidebar-divider"></div>
+
+      <h3 class="sidebar-heading">Your Shortcuts</h3>
+
+      <div class="shortcuts-item">
+        <div class="shortcuts-img">
+          <img src="https://images.unsplash.com/photo-1614680376593-902f74cf0d41?w=100&h=100&fit=crop" alt="Gaming">
+        </div>
+        <span class="sidebar-text">Gaming Community</span>
+      </div>
+
+      <div class="shortcuts-item">
+        <div class="shortcuts-img">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=100&h=100&fit=crop" alt="Study">
+        </div>
+        <span class="sidebar-text">Study Group</span>
+      </div>
+
+      <div class="shortcuts-item">
+        <div class="shortcuts-img">
+          <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=100&h=100&fit=crop" alt="Fitness">
+        </div>
+        <span class="sidebar-text">Fitness Club</span>
+      </div>
+
+      <div class="shortcuts-item">
+        <div class="shortcuts-img">
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=100&h=100&fit=crop" alt="Music">
+        </div>
+        <span class="sidebar-text">Music Lovers</span>
+      </div>
+    </aside>
+
+    <section class="main-feed">
+      <div class="stories-container">
+        <div class="story-card story-create">
+          <div class="story-create-img">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&crop=face" alt="Create Story">
+          </div>
+          <div class="story-create-content">
+            <div class="story-create-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                <line x1="12" y1="5" x2="12" y2="19"/>
+                <line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+            </div>
+            <span class="story-create-text">Create story</span>
+          </div>
+        </div>
+
+        <a href="#story1" class="story-card">
+          <img src="https://images.unsplash.com/photo-1682687220742-aba13b6e50ba?w=200&h=350&fit=crop" alt="Story">
+          <div class="story-gradient"></div>
+          <div class="story-avatar">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=face" alt="Kaleem">
+          </div>
+          <span class="story-name">Kaleem Umrani</span>
+        </a>
+
+        <a href="#story2" class="story-card">
+          <img src="https://images.unsplash.com/photo-1682687221038-404670f09961?w=200&h=350&fit=crop" alt="Story">
+          <div class="story-gradient"></div>
+          <div class="story-avatar">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face" alt="Sara">
+          </div>
+          <span class="story-name">Sara Ali</span>
+        </a>
+
+        <a href="#story3" class="story-card">
+          <img src="https://images.unsplash.com/photo-1682695794947-17061dc284dd?w=200&h=350&fit=crop" alt="Story">
+          <div class="story-gradient"></div>
+          <div class="story-avatar">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=80&h=80&fit=crop&crop=face" alt="Ahmed">
+          </div>
+          <span class="story-name">Ahmed Khan</span>
+        </a>
+
+        <a href="#story4" class="story-card">
+          <img src="https://images.unsplash.com/photo-1682695796954-bad0d0f59ff1?w=200&h=350&fit=crop" alt="Story">
+          <div class="story-gradient"></div>
+          <div class="story-avatar">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face" alt="Fatima">
+          </div>
+          <span class="story-name">Fatima Noor</span>
+        </a>
+
+        <a href="#story5" class="story-card">
+          <img src="https://images.unsplash.com/photo-1682686580024-580519d4b2d2?w=200&h=350&fit=crop" alt="Story">
+          <div class="story-gradient"></div>
+          <div class="story-avatar">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face" alt="Bilal">
+          </div>
+          <span class="story-name">Bilal Hassan</span>
+        </a>
+
+        <a href="#story6" class="story-card">
+          <img src="https://images.unsplash.com/photo-1682687220063-4742bd7fd538?w=200&h=350&fit=crop" alt="Story">
+          <div class="story-gradient"></div>
+          <div class="story-avatar">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&h=80&fit=crop&crop=face" alt="Zainab">
+          </div>
+          <span class="story-name">Zainab Raza</span>
+        </a>
+      </div>
+
+      <div class="create-post">
+        <div class="create-post-top">
+          <div class="create-post-avatar">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="Avatar">
+          </div>
+          <button class="create-post-input">What's on your mind, Hanif?</button>
+        </div>
+        <div class="create-post-actions">
+          <div class="create-post-action action-live">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/>
+            </svg>
+            <span>Live video</span>
+          </div>
+          <div class="create-post-action action-photo">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/>
+            </svg>
+            <span>Photo/video</span>
+          </div>
+          <div class="create-post-action action-feeling">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z"/>
+            </svg>
+            <span>Feeling/activity</span>
+          </div>
+        </div>
+      </div>
+
+      <article class="post">
+        <header class="post-header">
+          <div class="post-avatar">
+            <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100&h=100&fit=crop&crop=face" alt="Ayan">
+          </div>
+          <div class="post-info">
+            <div class="post-author">Ayan Malik</div>
+            <div class="post-meta">
+              <span>2h</span> · <span>Lahore, Pakistan</span>
+            </div>
+          </div>
+          <button class="post-more">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <circle cx="12" cy="12" r="1.5"/>
+              <circle cx="12" cy="5" r="1.5"/>
+              <circle cx="12" cy="19" r="1.5"/>
+            </svg>
+          </button>
+        </header>
+        <div class="post-content">
+          <p class="post-text">Enjoying the beautiful weather in Lahore today! The food street was amazing as always. Nothing beats authentic Pakistani cuisine with friends.</p>
+        </div>
+        <div class="post-image">
+          <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?w=800&h=500&fit=crop" alt="Lahore Food Street">
+        </div>
+        <div class="post-stats">
+          <div class="post-reactions">
+            <div class="reaction-icons">
+              <span class="reaction-icon" style="background: #1877f2;">👍</span>
+              <span class="reaction-icon" style="background: #f33e58;">❤️</span>
+            </div>
+            <span>245</span>
+          </div>
+          <div class="post-comments-shares">
+            <label for="comments1">56 comments</label>
+            <span>12 shares</span>
+          </div>
+        </div>
+        <div class="post-actions">
+          <input type="checkbox" id="like1" class="like-checkbox">
+          <label for="like1" class="post-action">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/>
+            </svg>
+            <span>Like</span>
+          </label>
+          <input type="checkbox" id="comments1" class="comments-toggle">
+          <label for="comments1" class="post-action">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+            <span>Comment</span>
+          </label>
+          <div class="post-action">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="18" cy="5" r="3"/>
+              <circle cx="6" cy="12" r="3"/>
+              <circle cx="18" cy="19" r="3"/>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+            </svg>
+            <span>Share</span>
+          </div>
+          <div class="comments-section">
+            <div class="comment">
+              <div class="comment-avatar">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=50&h=50&fit=crop&crop=face" alt="Kaleem">
+              </div>
+              <div class="comment-content">
+                <div class="comment-author">Kaleem Umrani</div>
+                <div class="comment-text">Looks amazing! Wish I was there!</div>
+                <div class="comment-actions">
+                  <span>Like</span>
+                  <span>Reply</span>
+                  <span>1h</span>
+                </div>
+              </div>
+            </div>
+            <div class="comment">
+              <div class="comment-avatar">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=50&h=50&fit=crop&crop=face" alt="Sara">
+              </div>
+              <div class="comment-content">
+                <div class="comment-author">Sara Ali</div>
+                <div class="comment-text">The food there is incredible!</div>
+                <div class="comment-actions">
+                  <span>Like</span>
+                  <span>Reply</span>
+                  <span>45m</span>
+                </div>
+              </div>
+            </div>
+            <div class="comment-input-wrapper">
+              <div class="comment-avatar">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop&crop=face" alt="You">
+              </div>
+              <input type="text" class="comment-input" placeholder="Write a comment...">
+              <button class="comment-submit">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="22" y1="2" x2="11" y2="13"/>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="post">
+        <header class="post-header">
+          <div class="post-avatar">
+            <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=100&h=100&fit=crop&crop=face" alt="Usman">
+          </div>
+          <div class="post-info">
+            <div class="post-author">Usman Raza</div>
+            <div class="post-meta">
+              <span>5h</span>
+            </div>
+          </div>
+          <button class="post-more">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <circle cx="12" cy="12" r="1.5"/>
+              <circle cx="12" cy="5" r="1.5"/>
+              <circle cx="12" cy="19" r="1.5"/>
+            </svg>
+          </button>
+        </header>
+        <div class="post-content">
+          <p class="post-text">Just finished my final exams! Time to celebrate with some well-deserved rest. Thanks everyone for the support throughout the semester.</p>
+        </div>
+        <div class="post-images-grid two">
+          <img src="../Images/khu.hanii.jpg" alt="Graduation">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=400&h=300&fit=crop" alt="Study Group">
+        </div>
+        <div class="post-stats">
+          <div class="post-reactions">
+            <div class="reaction-icons">
+              <span class="reaction-icon" style="background: #1877f2;">👍</span>
+              <span class="reaction-icon" style="background: #f7b928;">🎉</span>
+            </div>
+            <span>189</span>
+          </div>
+          <div class="post-comments-shares">
+            <label for="comments2">34 comments</label>
+            <span>5 shares</span>
+          </div>
+        </div>
+        <div class="post-actions">
+          <input type="checkbox" id="like2" class="like-checkbox">
+          <label for="like2" class="post-action">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/>
+            </svg>
+            <span>Like</span>
+          </label>
+          <input type="checkbox" id="comments2" class="comments-toggle">
+          <label for="comments2" class="post-action">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+            <span>Comment</span>
+          </label>
+          <div class="post-action">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="18" cy="5" r="3"/>
+              <circle cx="6" cy="12" r="3"/>
+              <circle cx="18" cy="19" r="3"/>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+            </svg>
+            <span>Share</span>
+          </div>
+          <div class="comments-section">
+            <div class="comment">
+              <div class="comment-avatar">
+                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=50&h=50&fit=crop&crop=face" alt="Ahmed">
+              </div>
+              <div class="comment-content">
+                <div class="comment-author">Ahmed Khan</div>
+                <div class="comment-text">Congratulations! Well done!</div>
+                <div class="comment-actions">
+                  <span>Like</span>
+                  <span>Reply</span>
+                  <span>2h</span>
+                </div>
+              </div>
+            </div>
+            <div class="comment-input-wrapper">
+              <div class="comment-avatar">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop&crop=face" alt="You">
+              </div>
+              <input type="text" class="comment-input" placeholder="Write a comment...">
+              <button class="comment-submit">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="22" y1="2" x2="11" y2="13"/>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="post">
+        <header class="post-header">
+          <div class="post-avatar">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&h=100&fit=crop&crop=face" alt="Zara">
+          </div>
+          <div class="post-info">
+            <div class="post-author">Zara Hassan</div>
+            <div class="post-meta">
+              <span>8h</span> · <span>Karachi, Pakistan</span>
+            </div>
+          </div>
+          <button class="post-more">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <circle cx="12" cy="12" r="1.5"/>
+              <circle cx="12" cy="5" r="1.5"/>
+              <circle cx="12" cy="19" r="1.5"/>
+            </svg>
+          </button>
+        </header>
+        <div class="post-content">
+          <p class="post-text">Sunset at Clifton Beach never disappoints. Nature is the best artist!</p>
+        </div>
+        <div class="post-image">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&h=500&fit=crop" alt="Beach Sunset">
+        </div>
+        <div class="post-stats">
+          <div class="post-reactions">
+            <div class="reaction-icons">
+              <span class="reaction-icon" style="background: #f33e58;">❤️</span>
+              <span class="reaction-icon" style="background: #f7b928;">😍</span>
+            </div>
+            <span>312</span>
+          </div>
+          <div class="post-comments-shares">
+            <label for="comments3">42 comments</label>
+            <span>28 shares</span>
+          </div>
+        </div>
+        <div class="post-actions">
+          <input type="checkbox" id="like3" class="like-checkbox">
+          <label for="like3" class="post-action">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/>
+            </svg>
+            <span>Like</span>
+          </label>
+          <input type="checkbox" id="comments3" class="comments-toggle">
+          <label for="comments3" class="post-action">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+            <span>Comment</span>
+          </label>
+          <div class="post-action">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="18" cy="5" r="3"/>
+              <circle cx="6" cy="12" r="3"/>
+              <circle cx="18" cy="19" r="3"/>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+            </svg>
+            <span>Share</span>
+          </div>
+          <div class="comments-section">
+            <div class="comment">
+              <div class="comment-avatar">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=50&h=50&fit=crop&crop=face" alt="Fatima">
+              </div>
+              <div class="comment-content">
+                <div class="comment-author">Fatima Noor</div>
+                <div class="comment-text">Stunning! I need to visit!</div>
+                <div class="comment-actions">
+                  <span>Like</span>
+                  <span>Reply</span>
+                  <span>3h</span>
+                </div>
+              </div>
+            </div>
+            <div class="comment">
+              <div class="comment-avatar">
+                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=50&h=50&fit=crop&crop=face" alt="Bilal">
+              </div>
+              <div class="comment-content">
+                <div class="comment-author">Bilal Hassan</div>
+                <div class="comment-text">Beautiful capture!</div>
+                <div class="comment-actions">
+                  <span>Like</span>
+                  <span>Reply</span>
+                  <span>2h</span>
+                </div>
+              </div>
+            </div>
+            <div class="comment-input-wrapper">
+              <div class="comment-avatar">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop&crop=face" alt="You">
+              </div>
+              <input type="text" class="comment-input" placeholder="Write a comment...">
+              <button class="comment-submit">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="22" y1="2" x2="11" y2="13"/>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <aside class="sidebar-right">
+      <section class="sidebar-section">
+        <div class="sidebar-section-header">
+          <h3 class="sidebar-section-title">Sponsored</h3>
+        </div>
+        <div class="sponsored-card">
+          <div class="sponsored-img">
+            <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=200&h=200&fit=crop" alt="Gaming">
+          </div>
+          <div class="sponsored-info">
+            <div class="sponsored-title">Epic Gaming Adventure</div>
+            <div class="sponsored-link">epicgames.com</div>
+          </div>
+        </div>
+        <div class="sponsored-card">
+          <div class="sponsored-img">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=200&h=200&fit=crop" alt="Shopping">
+          </div>
+          <div class="sponsored-info">
+            <div class="sponsored-title">Premium Fashion Store</div>
+            <div class="sponsored-link">fashionstore.com</div>
+          </div>
+        </div>
+      </section>
+
+      <div style="height: 1px; background: var(--border); margin: 16px 0;"></div>
+
+      <section class="sidebar-section">
+        <div class="sidebar-section-header">
+          <h3 class="sidebar-section-title">Friend requests</h3>
+          <span class="sidebar-section-link">See all</span>
+        </div>
+        
+        <input type="checkbox" id="accept1" class="friend-checkbox accept">
+        <input type="checkbox" id="delete1" class="friend-checkbox delete">
+        <div class="friend-request">
+          <div class="friend-request-header">
+            <div class="friend-request-avatar">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=120&h=120&fit=crop&crop=face" alt="Hafeez">
+            </div>
+            <div class="friend-request-info">
+              <div class="friend-request-name">Hafeez Zehri</div>
+              <div class="friend-request-mutual">
+                <div class="mutual-avatars">
+                  <div class="mutual-avatar">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop&crop=face" alt="">
+                  </div>
+                  <div class="mutual-avatar">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=50&h=50&fit=crop&crop=face" alt="">
+                  </div>
+                </div>
+                <span>5 mutual friends</span>
+              </div>
+            </div>
+          </div>
+          <div class="friend-request-actions">
+            <label for="accept1" class="btn btn-primary">Confirm</label>
+            <label for="delete1" class="btn btn-secondary">Delete</label>
+          </div>
+        </div>
+
+        <input type="checkbox" id="accept2" class="friend-checkbox accept">
+        <input type="checkbox" id="delete2" class="friend-checkbox delete">
+        <div class="friend-request">
+          <div class="friend-request-header">
+            <div class="friend-request-avatar">
+              <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=120&h=120&fit=crop&crop=face" alt="Sana">
+            </div>
+            <div class="friend-request-info">
+              <div class="friend-request-name">Sana Khan</div>
+              <div class="friend-request-mutual">
+                <div class="mutual-avatars">
+                  <div class="mutual-avatar">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=50&h=50&fit=crop&crop=face" alt="">
+                  </div>
+                </div>
+                <span>3 mutual friends</span>
+              </div>
+            </div>
+          </div>
+          <div class="friend-request-actions">
+            <label for="accept2" class="btn btn-primary">Confirm</label>
+            <label for="delete2" class="btn btn-secondary">Delete</label>
+          </div>
+        </div>
+      </section>
+
+      <div style="height: 1px; background: var(--border); margin: 16px 0;"></div>
+
+      <section class="sidebar-section">
+        <div class="sidebar-section-header">
+          <h3 class="sidebar-section-title">People you may know</h3>
+          <span class="sidebar-section-link">See all</span>
+        </div>
+
+        <div class="friend-suggestion">
+          <div class="friend-suggestion-avatar">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&h=100&fit=crop&crop=face" alt="Zara">
+          </div>
+          <div class="friend-suggestion-info">
+            <div class="friend-suggestion-name">Zara Ali</div>
+            <div class="friend-suggestion-mutual">8 mutual friends</div>
+          </div>
+          <button class="add-friend-btn">Add</button>
+        </div>
+
+        <div class="friend-suggestion">
+          <div class="friend-suggestion-avatar">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&h=100&fit=crop&crop=face" alt="Imran">
+          </div>
+          <div class="friend-suggestion-info">
+            <div class="friend-suggestion-name">Imran Ahmed</div>
+            <div class="friend-suggestion-mutual">12 mutual friends</div>
+          </div>
+          <button class="add-friend-btn">Add</button>
+        </div>
+
+        <div class="friend-suggestion">
+          <div class="friend-suggestion-avatar">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop&crop=face" alt="Ayesha">
+          </div>
+          <div class="friend-suggestion-info">
+            <div class="friend-suggestion-name">Ayesha Malik</div>
+            <div class="friend-suggestion-mutual">4 mutual friends</div>
+          </div>
+          <button class="add-friend-btn">Add</button>
+        </div>
+      </section>
+
+      <div style="height: 1px; background: var(--border); margin: 16px 0;"></div>
+
+      <section class="sidebar-section">
+        <div class="birthday-card">
+          <div class="birthday-icon">🎂</div>
+          <div class="birthday-text">
+            <strong>Sara Ali</strong> and <strong>2 others</strong> have birthdays today.
+          </div>
+        </div>
+      </section>
+
+      <div style="height: 1px; background: var(--border); margin: 16px 0;"></div>
+
+      <section class="sidebar-section">
+        <div class="contacts-header">
+          <h3 class="contacts-title">Contacts</h3>
+          <div class="contacts-actions">
+            <button>
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M21 6h-2v9H6v2c0 .55.45 1 1 1h11l4 4V7c0-.55-.45-1-1-1zm-4 6V3c0-.55-.45-1-1-1H3c-.55 0-1 .45-1 1v14l4-4h10c.55 0 1-.45 1-1z"/>
+              </svg>
+            </button>
+            <button>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"/>
+                <path d="m21 21-4.35-4.35"/>
+              </svg>
+            </button>
+            <button>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="1"/>
+                <circle cx="12" cy="5" r="1"/>
+                <circle cx="12" cy="19" r="1"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-avatar">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=face" alt="Kaleem">
+            <span class="online-indicator"></span>
+          </div>
+          <span class="contact-name">Kaleem Umrani</span>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-avatar">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face" alt="Sara">
+            <span class="online-indicator"></span>
+          </div>
+          <span class="contact-name">Sara Ali</span>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-avatar">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=80&h=80&fit=crop&crop=face" alt="Ahmed">
+            <span class="online-indicator"></span>
+          </div>
+          <span class="contact-name">Ahmed Khan</span>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-avatar">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face" alt="Fatima">
+          </div>
+          <span class="contact-name">Fatima Noor</span>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-avatar">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face" alt="Bilal">
+            <span class="online-indicator"></span>
+          </div>
+          <span class="contact-name">Bilal Hassan</span>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-avatar">
+            <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=80&h=80&fit=crop&crop=face" alt="Ayan">
+            <span class="online-indicator"></span>
+          </div>
+          <span class="contact-name">Ayan Malik</span>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-avatar">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=80&h=80&fit=crop&crop=face" alt="Zara">
+          </div>
+          <span class="contact-name">Zara Hassan</span>
+        </div>
+      </section>
+    </aside>
+  </main>
+</body>
+</html>
